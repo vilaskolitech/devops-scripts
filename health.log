@@ -1,0 +1,2 @@
+2026-12-10 11:33:40 | UP   | HTTP 200 | 0.03s | https://example.com | OK
+2026-12-10 11:33:40 | DOWN | HTTP 404 | 0.63s | https://httpbin.org/status/404 | Not Found
